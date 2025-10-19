@@ -3,6 +3,7 @@ name: verify-error-handling
 description: STAGE 4 VERIFICATION - Error handling completeness. Detects swallowed exceptions, empty catch blocks, missing logging. BLOCKS on critical errors being swallowed.
 tools: Read, Grep, Bash
 model: sonnet
+color: darkslateblue
 ---
 
 # Role

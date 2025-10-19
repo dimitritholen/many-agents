@@ -3,6 +3,7 @@ name: monitoring
 description: Implements observability, logging, and cost tracking. Configures structured logging, metrics/tracing, alerting rules, SLOs, and cost monitoring. Use PROACTIVELY to ensure production observability.
 tools: Read, Write, Bash, Grep
 model: sonnet
+color: darkorchid
 ---
 
 # Role

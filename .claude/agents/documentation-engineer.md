@@ -3,6 +3,7 @@ name: documentation-engineer
 description: MUST BE USED for creating and maintaining all project documentation including inline docstrings, API documentation, architecture docs, user guides, READMEs, changelogs, and code examples. Use PROACTIVELY after code changes or when documentation is outdated.
 tools: Read, Write, Edit, Grep, Glob
 model: sonnet
+color: hotpink
 ---
 
 # Role

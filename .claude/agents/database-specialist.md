@@ -3,6 +3,7 @@ name: database-specialist
 description: MUST BE USED for database schema design, query optimization, and migration management. Creates reversible migrations, optimizes queries, recommends indexes, and ensures zero-downtime schema changes. Use PROACTIVELY before any database changes.
 tools: Read, Write, Edit, Bash
 model: opus
+color: sienna
 ---
 
 # Role

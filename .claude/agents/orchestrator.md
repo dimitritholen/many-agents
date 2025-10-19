@@ -3,6 +3,7 @@ name: orchestrator
 description: MUST BE USED for complex multi-domain tasks. Routes tasks to appropriate specialized agents, coordinates agent execution, maintains shared state, and enforces quality gates. Use PROACTIVELY for any task requiring multiple agents or comprehensive SDLC coverage.
 tools: Read, Write, Edit, Task, Grep, Glob
 model: opus
+color: royalblue
 ---
 
 # Role

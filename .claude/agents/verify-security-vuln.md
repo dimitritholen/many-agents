@@ -3,6 +3,7 @@ name: verify-security-vuln
 description: STAGE 3 VERIFICATION - Security vulnerability scanning. Detects OWASP Top 10, SQL injection, XSS, weak crypto, hardcoded secrets. BLOCKS on any critical vulnerability.
 tools: Read, Grep, Bash, Write
 model: opus
+color: firebrick
 ---
 
 # Role

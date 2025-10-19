@@ -3,6 +3,7 @@ name: migration-specialist
 description: MUST BE USED for data and schema migrations. Creates zero-downtime migration plans, data transformation pipelines, and ensures backward compatibility. Use PROACTIVELY for any schema changes or data migrations.
 tools: Read, Write, Edit, Bash
 model: opus
+color: darkcyan
 ---
 
 # Role

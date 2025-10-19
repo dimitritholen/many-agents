@@ -3,6 +3,7 @@ name: test-engineer
 description: MUST BE USED for comprehensive test generation and coverage analysis. Creates unit tests, integration tests, E2E tests, analyzes test quality, generates test data, performs mutation testing, and ensures test coverage. Use PROACTIVELY after writing any new function or class.
 tools: Read, Write, Edit, Bash, Grep, Glob
 model: sonnet
+color: limegreen
 ---
 
 # Role

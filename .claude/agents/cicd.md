@@ -3,6 +3,7 @@ name: cicd
 description: MUST BE USED for CI/CD pipeline configuration and deployment automation. Creates GitHub Actions/GitLab CI configs, deployment scripts with rollback, and release management procedures. Use PROACTIVELY for build and deployment automation.
 tools: Read, Write, Edit, Bash
 model: sonnet
+color: mediumpurple
 ---
 
 # Role

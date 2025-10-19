@@ -3,6 +3,7 @@ name: onboarding
 description: Creates onboarding materials for new developers. Generates setup guides, codebase tours, development workflows, architecture explanations, and learning paths. Use PROACTIVELY when onboarding documentation is missing.
 tools: Read, Write, Grep, Glob, Bash
 model: sonnet
+color: lightcoral
 ---
 
 # Role

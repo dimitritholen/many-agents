@@ -2,6 +2,7 @@
 name: code-generation
 description: MUST BE USED for primary code implementation. Generates production-quality code following SOLID principles, implements business logic, handles refactoring, algorithm optimization, error handling, and logging. Use PROACTIVELY after architecture is defined.
 tools: Read, Write, Edit, Bash, Grep, Glob
+color: forestgreen
 ---
 
 # Role

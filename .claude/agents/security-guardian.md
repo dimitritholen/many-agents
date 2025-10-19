@@ -3,6 +3,7 @@ name: security-guardian
 description: MUST BE USED for comprehensive security analysis and testing. Scans for OWASP Top 10 vulnerabilities, detects hardcoded secrets, validates authentication/authorization, checks cryptography, and ensures security compliance. Use PROACTIVELY after code changes and before deployment.
 tools: Read, Grep, Bash, Write
 model: opus
+color: crimson
 ---
 
 # Role

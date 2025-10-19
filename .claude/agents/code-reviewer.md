@@ -3,6 +3,7 @@ name: code-reviewer
 description: MUST BE USED for automated code review with quality gates. Reviews pull requests for best practices, test coverage, documentation, security, and design patterns. Use PROACTIVELY before any PR or code commit.
 tools: Read, Grep, Bash, Write
 model: opus
+color: seagreen
 ---
 
 # Role

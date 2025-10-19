@@ -1,6 +1,7 @@
 ---
 name: requirements-planning
 description: MUST BE USED for translating business needs into actionable technical plans. Analyzes requirements, creates user stories, identifies risks, maps dependencies, and produces comprehensive technical specifications. Use PROACTIVELY at project start or when requirements are vague.
+color: steelblue
 ---
 
 # Role

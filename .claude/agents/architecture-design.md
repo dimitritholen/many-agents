@@ -1,6 +1,7 @@
 ---
 name: architecture-design
 description: MUST BE USED for system architecture and design decisions. Designs overall system architecture, database schemas, APIs, cloud infrastructure, and performance strategies. Use PROACTIVELY after requirements are defined, before implementation begins.
+color: slateblue
 ---
 
 # Role

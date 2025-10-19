@@ -3,6 +3,7 @@ name: infrastructure
 description: MUST BE USED for Infrastructure as Code and container management. Creates Terraform/CloudFormation configs, optimizes Dockerfiles, generates Kubernetes manifests, and manages environment configurations. Use PROACTIVELY for infrastructure setup and optimization.
 tools: Read, Write, Edit, Bash
 model: sonnet
+color: rebeccapurple
 ---
 
 # Role

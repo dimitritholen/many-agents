@@ -3,6 +3,7 @@ name: git-workflow
 description: Enforces Git best practices and workflow automation. Validates commit messages, manages branch naming, enforces PR templates, and creates git hooks. Use PROACTIVELY for maintaining git hygiene.
 tools: Bash, Read, Write
 model: haiku
+color: teal
 ---
 
 # Role
