@@ -1,0 +1,1 @@
+> **Archived.** Built in October 2025, in one day, as a set of 36 Claude Code subagents covering the software lifecycle, about half of them dedicated to verifying AI-written code, plus one orchestrator command. It is a snapshot of how I approached multi-agent work at the time and is no longer maintained.
